@@ -3,9 +3,9 @@
 To use:
 
 ```php
-$date = collect(['key' => 'value']);
+$data = collect(['key' => 'value']);
 
-Route::json('/json', $date);
+Route::json('/json', $data);
 ```
 
 Output json response.
