@@ -3,7 +3,7 @@
 To use:
 
 ```php
-Route::redirect('/contact_us', 'anotheRoute');
+Route::redirect('/contact_us', 'anotherRoute');
 ```
 
-Redirect route `countact_us` to `anotheRoute`
+Redirect route `countact_us` to `anotherRoute`
